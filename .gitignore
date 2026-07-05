@@ -1,0 +1,46 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+*.exe
+*.spec
+*.manifest
+*.log
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data
+*.csv
+*.xlsx
+*.parquet
+!data/online_shoppers_intention.csv
+
+# Reports and figures
+reports/figures/
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# Operating system
+.DS_Store
+Thumbs.db
